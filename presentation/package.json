@@ -28,7 +28,7 @@
     "grunt-cli": "~1.2.0",
     "grunt-contrib-connect": "^5.0.1",
     "grunt-contrib-cssmin": "^5.0.0",
-    "grunt-contrib-qunit": "^10.1.1",
+    "grunt-contrib-qunit": "^11.0.0",
     "grunt-contrib-uglify": "^5.2.2",
     "grunt-contrib-watch": "^1.1.0",
     "grunt-sass": "^4.1.0",
